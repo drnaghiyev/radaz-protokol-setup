@@ -1,6 +1,6 @@
 # RADAZ Protokol
 
-Radioloji protokollar üçün Windows proqramı. Cari versiya: **1.0.11**
+Radioloji protokollar üçün Windows proqramı. Cari versiya: **1.0.12**
 
 ## [Setup-u yüklə](https://github.com/drnaghiyev/radaz-protokol-setup/raw/main/RADAZ-Protokol-Setup.exe)
 
@@ -16,4 +16,4 @@ Köhnə versiyanın üstündən eyni qovluğa quraşdırın: pasiyent bazası ye
 
 Windows 10/11 (64 bit). PDF üçün Microsoft Word lazımdır.
 
-SHA-256: `4cf4619812a095fc079375a00f413b3fa2ede1fe8bebed5f710f2884d7df85bb`
+SHA-256: `bd25423d963499cea45686980b09cf7c83b4b70df06845703d7732b61a90bd3f`

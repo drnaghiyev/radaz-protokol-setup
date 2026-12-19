@@ -1,7 +1,7 @@
 {
- "version": "1.0.11",
- "size": 14477229,
- "sha256": "4cf4619812a095fc079375a00f413b3fa2ede1fe8bebed5f710f2884d7df85bb",
- "notes": "Yeni protokol tam boş açılır. “Bütün sənəd” sətri yığışdırıldı: Ctrl+A ilə hamısını seçib formatlayın. Aktivasiya kodu hələlik lazım deyil. Klinika başlığına sayt QR-ı. Ctrl+P yadda saxlayıb çap edir.",
- "sig": "62541516f9b7c025f0aff765c3cf78e43178079ac1d1e5eb399b006bf0bb3d5afde7b51937239e9bb22e5da234d400e304ff4a248c84184cf45a867da41bf000"
+ "version": "1.0.12",
+ "size": 14478036,
+ "sha256": "bd25423d963499cea45686980b09cf7c83b4b70df06845703d7732b61a90bd3f",
+ "notes": "Klinika başlığındakı telefon, e-poçt və sayt yazısı böyüdü: ölçü avtomatikdir (12 pt, yazı çox olanda 10 pt-yə qədər).",
+ "sig": "4976de217eafac848ad4fcd0fa02794c735d0bd42d4685fdd16345b5a64f03d09a2be3397292b7fcff1c5fd608676d31374c77b2282a077816e6bc9c4f926f0f"
 }
