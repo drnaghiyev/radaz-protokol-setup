@@ -14,4 +14,4 @@ Köhnə versiyanın üstündən eyni qovluğa quraşdırın: pasiyent bazası v�
 
 Windows 10/11 (64 bit). PDF üçün Microsoft Word lazımdır.
 
-SHA-256: `cab63874c841334e9130bb87076619cd73aba04b51388811435af68a256e583`
+SHA-256: `cab63874c841334e9130bb87076619cd73aba04b51388811435af68a256e583e`
