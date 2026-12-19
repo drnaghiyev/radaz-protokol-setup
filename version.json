@@ -1,7 +1,7 @@
 {
- "version": "1.0.8",
- "size": 14427575,
- "sha256": "b762467ca2ec7e6918670acfc420e33acd8ce79df6ad5e5ca302511acd79938e",
- "notes": "Çapda başlıq şəklinin itməsinə qarşı düzəliş",
- "sig": "5217a5ebeb1cfba23356c1b61c42a3bbaca105cb110bb6ae5d23068b18afb71a8fdce7c46c2162db281a6637b3bbd188991e360fdd4408e7418a359f77bc330f"
+ "version": "1.0.9",
+ "size": 14430667,
+ "sha256": "cab63874c841334e9130bb87076619cd73aba04b51388811435af68a256e583e",
+ "notes": "Başlıq, təsvir və nəticə bir sahədədir, tövsiyə silindi. Ctrl+P pəncərəsiz çap edir",
+ "sig": "95f53002452015b9c48bba7fabdacff7e037f4b662d689fced45c81410d055550045fa905ba06142c88d7d43a5d14deeadb60607607d27eb3f6138243c84f005"
 }
