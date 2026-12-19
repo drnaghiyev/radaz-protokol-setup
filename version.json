@@ -1,7 +1,7 @@
 {
- "version": "1.0.9",
- "size": 14430667,
- "sha256": "cab63874c841334e9130bb87076619cd73aba04b51388811435af68a256e583e",
- "notes": "Başlıq, təsvir və nəticə bir sahədədir, tövsiyə silindi. Ctrl+P pəncərəsiz çap edir",
- "sig": "95f53002452015b9c48bba7fabdacff7e037f4b662d689fced45c81410d055550045fa905ba06142c88d7d43a5d14deeadb60607607d27eb3f6138243c84f005"
+ "version": "1.0.10",
+ "size": 14477359,
+ "sha256": "0458e11b836c6bc3bf05d7193f19615a15ab894995e3c0d7de98f9d2d8a30e7d",
+ "notes": "Aktivasiya kodu hələlik lazım deyil. Başlıq və “Nəticə” sola, ortaya, sağa düzlənir. Klinika başlığına sayt QR-ı. Ctrl+P yadda saxlayıb çap edir. Bir “Yadda saxla” düyməsi.",
+ "sig": "69fc0538ed335b6e41ea5ec7296e9e8a04044f85d2d22bcec5f15f7e06e4ed96d222da36aecfb74d8ea172b6d5627a2096d7567d76325befa34e874862b54503"
 }
