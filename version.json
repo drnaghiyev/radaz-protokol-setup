@@ -1,7 +1,7 @@
 {
- "version": "1.0.7",
- "size": 14425090,
- "sha256": "de30e4eb4d63ad4becbca8a1fe22cfda5e600fc5a7909e74b409a4c446be7dc1",
- "notes": "Arxivdən açılan protokollar da WhatsApp və e-poçtla göndərilir",
- "sig": "ab86478bc08542b03e3ef5b2b25dcf64fdebf4d58358fd3dd56cbebd898f5805680709a12c4da8ee709f5f7b121af00988fb81008a96b0b8003a84abbbb0e20d"
+ "version": "1.0.8",
+ "size": 14427575,
+ "sha256": "b762467ca2ec7e6918670acfc420e33acd8ce79df6ad5e5ca302511acd79938e",
+ "notes": "Çapda başlıq şəklinin itməsinə qarşı düzəliş",
+ "sig": "5217a5ebeb1cfba23356c1b61c42a3bbaca105cb110bb6ae5d23068b18afb71a8fdce7c46c2162db281a6637b3bbd188991e360fdd4408e7418a359f77bc330f"
 }
