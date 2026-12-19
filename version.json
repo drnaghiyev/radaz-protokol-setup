@@ -1,7 +1,7 @@
 {
- "version": "1.0.6",
- "size": 14423606,
- "sha256": "2ba30625ab812df5352b7cbe80bcf6caac96274e1eaca246991bb0558a1cfdae",
- "notes": "Ön izləmə gizlidir, checkbox ilə açılır, eni dəyişir. Şablon mətni kursivdir",
- "sig": "b5b118b9b8240da6858d74d4d8e5a91c942f9a35b650c35b9a202b980cae319bc8452d10058f14f19d8be0d3beb0cb7d433b4dc4c11c90804be6c60291021f04"
+ "version": "1.0.7",
+ "size": 14425090,
+ "sha256": "de30e4eb4d63ad4becbca8a1fe22cfda5e600fc5a7909e74b409a4c446be7dc1",
+ "notes": "Arxivdən açılan protokollar da WhatsApp və e-poçtla göndərilir",
+ "sig": "ab86478bc08542b03e3ef5b2b25dcf64fdebf4d58358fd3dd56cbebd898f5805680709a12c4da8ee709f5f7b121af00988fb81008a96b0b8003a84abbbb0e20d"
 }
