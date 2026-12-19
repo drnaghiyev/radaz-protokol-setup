@@ -1,7 +1,7 @@
 {
- "version": "1.0.10",
- "size": 14477359,
- "sha256": "0458e11b836c6bc3bf05d7193f19615a15ab894995e3c0d7de98f9d2d8a30e7d",
- "notes": "Aktivasiya kodu hələlik lazım deyil. Başlıq və “Nəticə” sola, ortaya, sağa düzlənir. Klinika başlığına sayt QR-ı. Ctrl+P yadda saxlayıb çap edir. Bir “Yadda saxla” düyməsi.",
- "sig": "69fc0538ed335b6e41ea5ec7296e9e8a04044f85d2d22bcec5f15f7e06e4ed96d222da36aecfb74d8ea172b6d5627a2096d7567d76325befa34e874862b54503"
+ "version": "1.0.11",
+ "size": 14477229,
+ "sha256": "4cf4619812a095fc079375a00f413b3fa2ede1fe8bebed5f710f2884d7df85bb",
+ "notes": "Yeni protokol tam boş açılır. “Bütün sənəd” sətri yığışdırıldı: Ctrl+A ilə hamısını seçib formatlayın. Aktivasiya kodu hələlik lazım deyil. Klinika başlığına sayt QR-ı. Ctrl+P yadda saxlayıb çap edir.",
+ "sig": "62541516f9b7c025f0aff765c3cf78e43178079ac1d1e5eb399b006bf0bb3d5afde7b51937239e9bb22e5da234d400e304ff4a248c84184cf45a867da41bf000"
 }
